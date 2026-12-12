@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEUROX - Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card center">
+      <h1>NEUROX</h1>
+      <p class="tagline">Think Faster. Play Smarter. Challenge Everyone.</p>
+    </div>
+    <div class="card">
+      <h2 id="title">Player Login</h2>
+      <form id="authForm">
+        <div id="nameRow" class="hidden">
+          <label for="name">Player Name</label>
+          <input id="name" type="text" placeholder="e.g. Yahya" maxlength="40">
+        </div>
+        <label for="email">Email or Student ID</label>
+        <input id="email" type="text" placeholder="e.g. student@example.com" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="At least 6 characters" required>
+        <label><input type="checkbox" id="showPw">Show password</label>
+        <p class="error" id="error"></p>
+        <button class="btn" id="submitBtn" type="submit">Login</button>
+      </form>
+      <p class="muted"><span id="switchText">New player?</span>
+        <button class="link-btn" id="switchBtn" type="button">Create an account</button></p>
+    </div>
+  </div>
+  <script src="auth.js"></script>
+</body>
+</html>

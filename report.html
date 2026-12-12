@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEUROX - Weak-Points Report</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Session Report</h1>
+      <p class="muted">Player: <strong id="playerName"></strong></p>
+      <span class="badge">Session score: <span id="totalScore">0</span></span>
+      <span class="badge">Session games: <span id="gamesPlayed">0</span></span>
+      <br>
+      <span class="badge">All-time games: <span id="allGames">-</span></span>
+      <span class="badge">Best game score: <span id="bestScore">-</span></span>
+    </div>
+
+    <div class="card">
+      <h2>Weak Points Identified</h2>
+      <div id="weakList"></div>
+    </div>
+
+    <div class="card">
+      <h2>Strong Points</h2>
+      <div id="strongList"></div>
+    </div>
+
+    <div class="card">
+      <button class="btn" onclick="window.location.href='dashboard.html'">Play More Games</button>
+      <p class="note">Scores and weak points reflect game performance and practice guidance only - not clinical, medical, or IQ assessments.</p>
+    </div>
+  </div>
+  <script src="report.js"></script>
+</body>
+</html>

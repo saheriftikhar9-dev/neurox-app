@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEUROX - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <div class="container">
+
+    <div class="card topbar">
+      <div>
+        <h1>NEUROX</h1>
+        <div class="muted">Player: <strong id="playerName"></strong></div>
+      </div>
+      <div>
+        <span class="badge">Games played: <span id="gameCount">0</span></span>
+        <span class="badge">Score: <span id="totalScore">0</span></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <button class="btn" id="reportBtn">Finish &amp; View Weak-Points Report</button>
+      <button class="btn danger" id="logoutBtn">Logout</button>
+    </div>
+
+    <div class="card" id="menu">
+      <h2>Game Arena</h2>
+      <div class="game-list" id="gameList"></div>
+    </div>
+
+    <div class="card hidden center" id="arena"></div>
+
+  </div>
+
+  <script src="wordlist.js"></script>
+  <script src="games.js"></script>
+  <script src="games2.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
